@@ -1,4 +1,5 @@
 1. Install VS code
+1. Clone https://github.com/Australian-Imaging-Service/pipelines repo
 1. Create Python virtual environment (see https://docs.python.org/3/library/venv.html)
 1. Activate the new virtual environment
 In VS code
