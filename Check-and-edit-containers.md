@@ -6,10 +6,10 @@ Then, you can do **docker exec** to to run commands on the already running conta
 
 **docker exec -it `container-id` /bin/bash**
 
-to update the apps inside the container: 
+To update the apps inside the container: 
 
 **apt update**
 
-to install i.e tree in the container:
+To install i.e tree in the container:
 
 **apt install tree**
