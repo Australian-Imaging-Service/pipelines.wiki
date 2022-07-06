@@ -1,11 +1,8 @@
 ### Problem
-
-
+Pytest fails to discover the unit tests
 
 ### Environment
 MacOs
-
-### Cause
 
 ### Solution
 1. Make sure you select **Pytest** as a Test framework 
