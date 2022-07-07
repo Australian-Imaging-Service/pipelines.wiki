@@ -23,6 +23,6 @@ Some of the packages used in pipelines require a license
 At the root of Pipelines project, create a `licenses` directory and upload the required licenses there
 
 ### Optional
-1. Clone other (AIS) GH repositories to be able to modify them
+1. Clone other (AIS) GitHub repositories to be able to modify them
 1. In order to use the project in editable mode (i.e. setuptools "develop mode") from a local project path, 
 use `pip install -e /path/to/your/repo`
