@@ -12,6 +12,7 @@ Clone https://github.com/Australian-Imaging-Service/pipelines
 1. Select the Python interpreter from venv (using cmd+shift+p -> Select: Python interpreter)
 1. Check that the virtual environment is activated
 1. In the test explorer tab, choose "Configure Python tests" and select **Pytest**
+
 <br/><img width="280" alt="Screen Shot 2022-07-05 at 4 50 11 pm" src="https://user-images.githubusercontent.com/38680187/177267540-89df7d64-f7c2-4631-9e95-cf94b4877c6b.png"><br/>
 
 ### Licenses
